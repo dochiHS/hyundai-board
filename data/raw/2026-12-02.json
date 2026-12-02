@@ -1,0 +1,135 @@
+{
+  "fetched_at": "2026-12-02T03:32:58.609Z",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=5d&interval=1d",
+  "http_status": 200,
+  "body": {
+    "chart": {
+      "result": [
+        {
+          "meta": {
+            "currency": "KRW",
+            "symbol": "005380.KS",
+            "exchangeName": "KSC",
+            "fullExchangeName": "KSE",
+            "instrumentType": "EQUITY",
+            "firstTradeDate": 946944000,
+            "regularMarketTime": 1796181173,
+            "hasPrePostMarketData": false,
+            "gmtoffset": 32400,
+            "timezone": "KST",
+            "exchangeTimezoneName": "Asia/Seoul",
+            "regularMarketPrice": 270500,
+            "regularMarketChangePercent": -3.387,
+            "fulldayPrice": 270500,
+            "fulldayChange": -9500,
+            "fulldayChangePercent": -3.387,
+            "fiftyTwoWeekHigh": 783000,
+            "fiftyTwoWeekLow": 240500,
+            "regularMarketDayHigh": 284000,
+            "regularMarketDayLow": 270500,
+            "regularMarketVolume": 293698,
+            "longName": "Hyundai Motor Company",
+            "shortName": "HyundaiMtr",
+            "chartPreviousClose": 269500,
+            "priceHint": 2,
+            "currentTradingPeriod": {
+              "pre": {
+                "timezone": "KST",
+                "start": 1796164200,
+                "end": 1796169600,
+                "gmtoffset": 32400
+              },
+              "regular": {
+                "timezone": "KST",
+                "start": 1796169600,
+                "end": 1796191200,
+                "gmtoffset": 32400
+              },
+              "post": {
+                "timezone": "KST",
+                "start": 1796191200,
+                "end": 1796202000,
+                "gmtoffset": 32400
+              }
+            },
+            "dataGranularity": "1d",
+            "range": "5d",
+            "validRanges": [
+              "1d",
+              "5d",
+              "1mo",
+              "3mo",
+              "6mo",
+              "1y",
+              "2y",
+              "5y",
+              "10y",
+              "ytd",
+              "max"
+            ]
+          },
+          "timestamp": [
+            1795651200,
+            1795737600,
+            1795996800,
+            1796083200,
+            1796169600
+          ],
+          "indicators": {
+            "quote": [
+              {
+                "volume": [
+                  369341,
+                  387943,
+                  731904,
+                  492724,
+                  293698
+                ],
+                "low": [
+                  258000,
+                  259500,
+                  273500,
+                  277000,
+                  270500
+                ],
+                "open": [
+                  270500,
+                  260000,
+                  273500,
+                  279500,
+                  281000
+                ],
+                "high": [
+                  275500,
+                  271000,
+                  282500,
+                  283500,
+                  284000
+                ],
+                "close": [
+                  259000,
+                  269000,
+                  282000,
+                  280000,
+                  270500
+                ]
+              }
+            ],
+            "adjclose": [
+              {
+                "adjclose": [
+                  256500,
+                  269000,
+                  282000,
+                  280000,
+                  270500
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "error": null
+    }
+  }
+}
