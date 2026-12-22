@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T16:12:40.844Z",
+  "fetched_at": "2026-12-22T14:37:08.241Z",
   "url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=5d&interval=1d",
   "http_status": 200,
   "body": {
@@ -14,42 +14,42 @@
             "fullExchangeName": "KSE",
             "instrumentType": "EQUITY",
             "firstTradeDate": 946944000,
-            "regularMarketTime": 1797834614,
+            "regularMarketTime": 1797921007,
             "hasPrePostMarketData": false,
             "gmtoffset": 32400,
             "timezone": "KST",
             "exchangeTimezoneName": "Asia/Seoul",
-            "regularMarketPrice": 314000,
-            "regularMarketChangePercent": 15.229,
-            "fulldayPrice": 314000,
-            "fulldayChange": 41500,
-            "fulldayChangePercent": 15.229,
+            "regularMarketPrice": 316000,
+            "regularMarketChangePercent": 0.637,
+            "fulldayPrice": 316000,
+            "fulldayChange": 2000,
+            "fulldayChangePercent": 0.637,
             "fiftyTwoWeekHigh": 783000,
             "fiftyTwoWeekLow": 240500,
-            "regularMarketDayHigh": 314000,
-            "regularMarketDayLow": 273500,
-            "regularMarketVolume": 2512842,
+            "regularMarketDayHigh": 327500,
+            "regularMarketDayLow": 309000,
+            "regularMarketVolume": 1583539,
             "longName": "Hyundai Motor Company",
             "shortName": "HyundaiMtr",
-            "chartPreviousClose": 271000,
+            "chartPreviousClose": 269000,
             "priceHint": 2,
             "currentTradingPeriod": {
               "pre": {
                 "timezone": "KST",
-                "start": 1797892200,
                 "end": 1797897600,
+                "start": 1797892200,
                 "gmtoffset": 32400
               },
               "regular": {
                 "timezone": "KST",
-                "start": 1797897600,
                 "end": 1797919200,
+                "start": 1797897600,
                 "gmtoffset": 32400
               },
               "post": {
                 "timezone": "KST",
-                "start": 1797919200,
                 "end": 1797930000,
+                "start": 1797919200,
                 "gmtoffset": 32400
               }
             },
@@ -70,60 +70,60 @@
             ]
           },
           "timestamp": [
-            1797292800,
             1797379200,
             1797465600,
             1797552000,
-            1797811200
+            1797811200,
+            1797897600
           ],
           "indicators": {
             "quote": [
               {
-                "low": [
-                  263500,
-                  259000,
-                  260000,
-                  263500,
-                  273500
-                ],
-                "high": [
-                  271000,
-                  266500,
-                  270000,
-                  278500,
-                  314000
-                ],
                 "close": [
-                  269000,
                   266000,
                   265000,
                   272500,
-                  null
+                  314000,
+                  316000
                 ],
-                "open": [
-                  271000,
+                "low": [
+                  259000,
+                  260000,
                   263500,
-                  269000,
-                  269500,
-                  273500
+                  273500,
+                  309000
                 ],
                 "volume": [
-                  422088,
                   365655,
                   347696,
                   649515,
-                  2512842
+                  2311283,
+                  1583539
+                ],
+                "high": [
+                  266500,
+                  270000,
+                  278500,
+                  314000,
+                  327500
+                ],
+                "open": [
+                  263500,
+                  269000,
+                  269500,
+                  273500,
+                  317000
                 ]
               }
             ],
             "adjclose": [
               {
                 "adjclose": [
-                  269000,
                   266000,
                   265000,
                   272500,
-                  null
+                  314000,
+                  316000
                 ]
               }
             ]
