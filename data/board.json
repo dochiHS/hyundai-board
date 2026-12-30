@@ -802,12 +802,12 @@
     {
       "id": "hyundai-motor-005380-prev-close:2026-12-30",
       "signal_id": "hyundai-motor-005380-prev-close",
-      "normalized_value": 311000,
+      "normalized_value": 318000,
       "unit": "KRW",
       "source_name": "Yahoo Finance 일봉 · 현대차(005380.KS) 전 거래일 종가",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=5d&interval=1d",
-      "source_time": "2026-12-28T09:00:00+09:00",
-      "fetched_at": "2026-12-29T15:26:25.190Z",
+      "source_time": "2026-12-29T09:00:00+09:00",
+      "fetched_at": "2026-12-30T14:42:25.288Z",
       "record_timezone": "Asia/Seoul",
       "record_date": "2026-12-30"
     }
@@ -817,7 +817,7 @@
     "error_code": "none"
   },
   "last_attempt": {
-    "at": "2026-12-29T15:26:25.190Z",
+    "at": "2026-12-30T14:42:25.288Z",
     "ok": true,
     "error_code": "none",
     "detail": null,
@@ -825,6 +825,14 @@
     "http_status": 200
   },
   "attempts": [
+    {
+      "at": "2026-12-30T14:42:25.288Z",
+      "ok": true,
+      "error_code": "none",
+      "detail": null,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=5d&interval=1d",
+      "http_status": 200
+    },
     {
       "at": "2026-12-29T15:26:25.190Z",
       "ok": true,
@@ -1051,14 +1059,6 @@
     },
     {
       "at": "2026-11-18T15:57:52.829Z",
-      "ok": true,
-      "error_code": "none",
-      "detail": null,
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=5d&interval=1d",
-      "http_status": 200
-    },
-    {
-      "at": "2026-11-17T16:28:15.400Z",
       "ok": true,
       "error_code": "none",
       "detail": null,
